@@ -43,8 +43,7 @@ portfolio/
 ├── style.css
 ├── script.js
 ├── assets/
-│   ├── images/
-│   └── icons/
+│   ├── images
 └── README.md
 ```
 
@@ -67,10 +66,10 @@ portfolio/
 
 Add your links below:
 
-- LinkedIn: https://linkedin.com/in/your-profile
-- GitHub: https://github.com/your-username
-- Instagram: https://instagram.com/your-username
-- X (Twitter): https://x.com/your-username
+- LinkedIn: https://www.linkedin.com/in/shlok-g-champaneri-598458375?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- GitHub: https://github.com/chmapanerishook
+- Instagram: https://www.instagram.com/shlok_champaneri_18?igsh=MWFoaXlsNDl5MGsyMw==
+- X (Twitter): https://x.com/ShlokChamp
 
 ## 💡 Future Improvements
 
